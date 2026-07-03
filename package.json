@@ -1,0 +1,13 @@
+{
+  "name": "ad-watch",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Monitors Egyptian real estate competitor Facebook pages via the public Ad Library and alerts on new campaigns / quiet periods.",
+  "scripts": {
+    "watch": "node scripts/run.js"
+  },
+  "dependencies": {
+    "playwright": "^1.48.0"
+  }
+}
